@@ -2,4 +2,8 @@
 
 Welcome to Medusa, a JavaFX library for Gauges.
 
-Please find the binaries either on Maven Central or on [bintray](https://bintray.com/hansolo/Medusa)
+# Binaries
+You could find the binaries either on Maven Central or on [bintray](https://bintray.com/hansolo/Medusa)
+
+# Gauge Overview
+![Gauge Overview](https://dl.dropboxusercontent.com/u/84552/medusa/GaugeDescription.png)
