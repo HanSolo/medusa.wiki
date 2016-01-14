@@ -14,7 +14,7 @@ To play around with it you have to enable the different boolean properties.
 ```java
 Gauge gauge = 
       GaugeBuilder.create()
-                  .prefSize(500,500)                                                               // Preferred size control
+                  .prefSize(500,500)                                                               // Preferred size of control
                   // Related to Foreground Elements
                   .foregroundBaseColor(Color.BLACK)                                                // Color for title, subtitle, unit, value, tick label, zeroColor, tick mark, major tick mark, medium tick mark and minor tick mark
                   // Related to Title Text
