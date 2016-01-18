@@ -22,6 +22,7 @@ thresholdColor = Color.BLACK
 ```
 **Attention:**
 Keep in mind that you have to add sections to see the colored areas
+
 ![BulletChartSkin](https://dl.dropboxusercontent.com/u/84552/medusa/BulletChartSkin.png)
 
 ***
