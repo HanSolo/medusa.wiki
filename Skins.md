@@ -9,7 +9,7 @@ foregroundPaint = Color.BLACK
 lcdVisible      = true
 shadowsEnabled  = true
 ```
-
+![AmpSkin](https://dl.dropboxusercontent.com/u/84552/medusa/AmpSkin.png)
 
 ***
 
@@ -22,7 +22,7 @@ thresholdColor = Color.BLACK
 ```
 **Attention:**
 Keep in mind that you have to add sections to see the colored areas
-
+![BulletChartSkin](https://dl.dropboxusercontent.com/u/84552/medusa/BulletChartSkin.png)
 
 ***
 
@@ -34,7 +34,7 @@ decimals           = 0
 barBackgroundColor = Color.LIGHTGRAY
 barColor           = Color.rgb(93,190,205)
 ```
-
+![DashboardSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DashboardSkin.png)
 
 ***
 
@@ -50,7 +50,7 @@ unitColor       = Gauge.DARK_COLOR
 borderPaint     = Color.rgb(208, 208, 208)
 decimals        = 0
 ```
-
+![FlatSkin](https://dl.dropboxusercontent.com/u/84552/medusa/FlatSkin.png)
 
 ***
 
@@ -68,7 +68,7 @@ needleColor          = Color.rgb(71,71,71)
 barBackgroundColor   = Color.rgb(232,231,223)
 barColor             = Color.rgb(255,0,39)
 ```
-
+![IndicatorSkin](https://dl.dropboxusercontent.com/u/84552/medusa/IndicatorSkin.png)
 
 ***
 
@@ -83,7 +83,7 @@ thresholdVisible    = true
 thresholdColor      = Color.rgb(45,86,184)
 needleColor         = Color.rgb(74,74,74)
 ```
-
+![KpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/KpiSkin.png)
 
 ***
 
@@ -103,7 +103,7 @@ tickLabelColor       = Color.rgb(151, 151, 151)
 tickMarkColor        = Color.BLACK
 tickLabelOrientation = TickLabelOrientation.ORTHOGONAL
 ```
-
+![ModernSkin](https://dl.dropboxusercontent.com/u/84552/medusa/ModernSkin.png)
 
 ***
 
@@ -113,7 +113,7 @@ Default presets when using GaugeBuilder or setSkinType() method
 ```java
 knobPosition = Pos.BOTTOM_RIGHT
 ```
-
+![QuarterSkin](https://dl.dropboxusercontent.com/u/84552/medusa/QuarterSkin.png)
 
 ***
 
@@ -131,7 +131,7 @@ titleColor         = Color.WHITE
 ```
 **Attention:**
 Keep in mind that you have to add sections to see the colored areas
-
+![SimpleSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SimpleSkin.png)
 
 ***
 
@@ -146,7 +146,7 @@ titleColor         = Color.rgb(142,147,151)
 valueColor         = Color.rgb(228,231,238)
 unitColor          = Color.rgb(142,147,151)
 ```
-
+[https://dl.dropboxusercontent.com/u/84552/medusa/SlimSkin.png](SlimSkin)
 
 ***
 
@@ -163,3 +163,4 @@ titleColor         = Color.WHITE
 valueColor         = Color.WHITE
 unitColor          = Color.WHITE
 ```
+![SpaceXSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SpaceXSkin.png)
