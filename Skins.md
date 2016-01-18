@@ -149,7 +149,7 @@ titleColor         = Color.rgb(142,147,151)
 valueColor         = Color.rgb(228,231,238)
 unitColor          = Color.rgb(142,147,151)
 ```
-[https://dl.dropboxusercontent.com/u/84552/medusa/SlimSkin.png](SlimSkin)
+![SlimSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SlimSkin.png)
 
 ***
 
