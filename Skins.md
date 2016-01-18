@@ -11,6 +11,8 @@ shadowsEnabled  = true
 
 
 
+***
+
 # BulletChartSkin
 
 Default presets when using GaugeBuilder or setSkinType() method
@@ -23,6 +25,8 @@ Keep in mind that you have to add sections to see the colored areas
 
 
 
+***
+
 #DashboardSkin
 
 Default presets when using GaugeBuilder or setSkinType() method
@@ -33,6 +37,7 @@ barColor           = Color.rgb(93,190,205)
 
 
 
+***
 
 #FlatSkin
 
@@ -47,6 +52,8 @@ borderPaint     = Color.rgb(208, 208, 208)
 decimals        = 0
 
 
+
+***
 
 #IndicatorSkin
 
@@ -63,6 +70,9 @@ barBackgroundColor   = Color.rgb(232,231,223)
 barColor             = Color.rgb(255,0,39)
 
 
+
+***
+
 #KpiSkin
 
 Default presets when using GaugeBuilder or setSkinType() method
@@ -75,6 +85,8 @@ thresholdColor      = Color.rgb(45,86,184)
 needleColor         = Color.rgb(74,74,74)
 
 
+
+***
 
 #ModernSkin
 
@@ -93,6 +105,9 @@ tickMarkColor        = Color.BLACK
 tickLabelOrientation = TickLabelOrientation.ORTHOGONAL
 
 
+
+***
+
 #QuarterSkin
 
 Default presets when using GaugeBuilder or setSkinType() method
@@ -101,6 +116,7 @@ knobPosition = Pos.BOTTOM_RIGHT
 
 
 
+***
 
 #SimpleSkin
 
@@ -118,6 +134,9 @@ titleColor         = Color.WHITE
 Keep in mind that you have to add sections to see the colored areas
 
 
+
+***
+
 #SlimSkin
 
 Default presets when using GaugeBuilder or setSkinType() method
@@ -130,6 +149,8 @@ valueColor         = Color.rgb(228,231,238)
 unitColor          = Color.rgb(142,147,151)
 
 
+
+***
 
 #SpaceXSkin
 
