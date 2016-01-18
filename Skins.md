@@ -114,7 +114,8 @@ Default presets when using GaugeBuilder or setSkinType() method
 ```java
 knobPosition = Pos.BOTTOM_RIGHT
 ```
-The four different quarters can be set by combining the knobPosition and scaleDirection properties
+The four different quarters can be set by combining the knobPosition 
+and scaleDirection properties
 ![QuarterSkin](https://dl.dropboxusercontent.com/u/84552/medusa/QuarterSkin.png)
 
 ***
