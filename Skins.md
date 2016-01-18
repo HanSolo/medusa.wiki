@@ -1,7 +1,7 @@
 # AmpSkin
 
 Default presets when using GaugeBuilder or setSkinType() method
-
+``java
 titleColor      = Color.WHITE
 ledVisible      = true
 backgroundPaint = Color.WHITE
