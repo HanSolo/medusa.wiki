@@ -115,10 +115,44 @@ Default presets when using GaugeBuilder or setSkinType() method
 knobPosition = Pos.BOTTOM_RIGHT
 ```
 The four different quarters can be set by combining the knobPosition 
-and scaleDirection properties
+and scaleDirection properties.
+Allowed values for knobPosition are
+* Pos.BOTTOM_RIGHT (default)
+* Pos.TOP_RIGHT
+* Pos.TOP_LEFT
+* Pos.BOTTOM_LEFT
 
 ![QuarterSkin](https://dl.dropboxusercontent.com/u/84552/medusa/QuarterSkin.png)
 
+***
+
+#HSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+knobPosition = Pos.BOTTOM_CENTER
+```
+One can change the location of the knob from Pos.BOTTOM_CENTER to POS.TOP_CENTER by using the setKnobPosition() method
+Allowed values for knobPosition are
+* Pos.BOTTOM_CENTER (default)
+* Pos.TOP_CENTER
+
+![HSkin](https://dl.dropboxusercontent.com/u/84552/medusa/HSkin.png)
+
+***
+
+#VSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+knobPosition = Pos.CENTER_RIGHT
+```
+One can change the location of the knob from Pos.CENTER_RIGHT to POS.CENTER_LEFT by using the setKnobPosition() method
+Allowed values for knobPosition are
+* Pos.CENTER_RIGHT (default)
+* Pos.CENTER_LEFT
+
+![VSkin](https://dl.dropboxusercontent.com/u/84552/medusa/VSkin.png)
 ***
 
 #SimpleSkin
