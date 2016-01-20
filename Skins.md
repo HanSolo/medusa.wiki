@@ -68,6 +68,7 @@ tickLabelsVisible    = false
 needleColor          = Color.rgb(71,71,71)
 barBackgroundColor   = Color.rgb(232,231,223)
 barColor             = Color.rgb(255,0,39)
+angleRange           = 180
 ```
 ![IndicatorSkin](https://dl.dropboxusercontent.com/u/84552/medusa/IndicatorSkin.png)
 
@@ -83,6 +84,7 @@ barColor            = Color.rgb(168,204,254)
 thresholdVisible    = true
 thresholdColor      = Color.rgb(45,86,184)
 needleColor         = Color.rgb(74,74,74)
+angleRange          = 128
 ```
 ![KpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/KpiSkin.png)
 
@@ -113,6 +115,7 @@ tickLabelOrientation = TickLabelOrientation.ORTHOGONAL
 Default presets when using GaugeBuilder or setSkinType() method
 ```java
 knobPosition = Pos.BOTTOM_RIGHT
+angleRange   = 90
 ```
 The four different quarters can be set by combining the knobPosition 
 and scaleDirection properties.
@@ -131,6 +134,7 @@ Allowed values for knobPosition are
 Default presets when using GaugeBuilder or setSkinType() method
 ```java
 knobPosition = Pos.BOTTOM_CENTER
+angleRange   = 180
 ```
 One can change the location of the knob from Pos.BOTTOM_CENTER to POS.TOP_CENTER by using the setKnobPosition() method
 Allowed values for knobPosition are
@@ -146,6 +150,7 @@ Allowed values for knobPosition are
 Default presets when using GaugeBuilder or setSkinType() method
 ```java
 knobPosition = Pos.CENTER_RIGHT
+angleRange   = 180
 ```
 One can change the location of the knob from Pos.CENTER_RIGHT to POS.CENTER_LEFT by using the setKnobPosition() method
 Allowed values for knobPosition are
