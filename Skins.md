@@ -207,3 +207,16 @@ valueColor         = Color.WHITE
 unitColor          = Color.WHITE
 ```
 ![SpaceXSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SpaceXSkin.png)
+
+***
+
+#LcdSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+decimals                = 1
+tickLabelDecimals       = 1
+minMeasuredValueVisible = true
+maxMeasuredValueVisible = true
+```
+![LcdSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LcdSkin.png)
