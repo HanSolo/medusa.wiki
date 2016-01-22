@@ -220,3 +220,19 @@ minMeasuredValueVisible = true
 maxMeasuredValueVisible = true
 ```
 ![LcdSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LcdSkin.png)
+
+***
+
+#TinySkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+backgroundPaint       = Color.rgb(216, 216, 216)
+borderPaint           = Color.rgb(76, 76, 76)
+barBackgroundColor    = Color.rgb(76, 76, 76, 0.2)
+needleColor           = Color.rgb(76, 76, 76)
+sectionsVisible       = true
+majorTickMarksVisible = true
+majorTickMarkColor    = Color.WHITE
+```
+![TinySkin](https://dl.dropboxusercontent.com/u/84552/medusa/TinySkin.png)
