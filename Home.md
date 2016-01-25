@@ -5,6 +5,9 @@ Welcome to Medusa, a JavaFX library for Gauges.
 # Binaries
 You could find the binaries either on Maven Central or on [bintray](https://bintray.com/hansolo/Medusa)
 
+# Skins
+Please find a list of the available skins with screenshots and default settings on the [Skins](https://github.com/HanSolo/Medusa/wiki/Skins) page
+
 # Gauge Overview
 On the following image you can see the main features of a standard Medusa Gauge.
 ![Gauge Overview](https://dl.dropboxusercontent.com/u/84552/medusa/GaugeDescription.png)
