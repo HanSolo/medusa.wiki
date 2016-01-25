@@ -236,3 +236,27 @@ majorTickMarksVisible = true
 majorTickMarkColor    = Color.WHITE
 ```
 ![TinySkin](https://dl.dropboxusercontent.com/u/84552/medusa/TinySkin.png)
+
+***
+
+#BatterySkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+barBackgroundColor = Color.BLACK
+barColor           = Color.BLACK
+valueColor         = Color.WHITE
+orientation        = Orientation.HORIZONTAL
+```
+![BatterySkin](https://dl.dropboxusercontent.com/u/84552/medusa/BatterySkin.png)
+
+***
+
+#LevelSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+barColor   = Color.CYAN
+valueColor = Color.WHITE
+```
+![LevelSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LevelSkin.png)
