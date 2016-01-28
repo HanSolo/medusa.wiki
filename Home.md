@@ -7,8 +7,8 @@ You could find the binaries either on Maven Central or on [bintray](https://bint
 
 ## Skins
 Please find a list of the available skins incl. screenshots and default settings on the following pages
-  [Gauge Skins](https://github.com/HanSolo/Medusa/wiki/Gauge Skins)
-  [Clock Skins](https://github.com/HanSolo/Medusa/wiki/Clock-Skins)
+* [Gauge Skins](https://github.com/HanSolo/Medusa/wiki/Gauge Skins)
+* [Clock Skins](https://github.com/HanSolo/Medusa/wiki/Clock-Skins)
 
 ## Gauge Overview
 On the following image you can see the main features of a standard Medusa Gauge.
