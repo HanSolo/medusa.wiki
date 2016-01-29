@@ -49,3 +49,55 @@ titleVisible   = false
 dateVisible    = false
 ```
 ![LcdClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LcdClockSkin.png)
+
+***
+
+# PearClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+backgroundPaint     = Color.BLACK
+hourTickMarkColor   = Color.WHITE
+minuteTickMarkColor = Color.rgb(115, 115, 115)
+hourNeedleColor     = Color.WHITE
+minuteNeedleColor   = Color.WHITE
+secondNeedleColor   = Color.rgb(255, 165, 24)
+setDateColor        = Color.WHITE
+setDateVisible      = true
+setSecondsVisible   = true
+setTextVisible      = false
+setTitleVisible     = false
+```
+![PearClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/PearClockSkin.png)
+
+***
+
+# PlainClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+backgroundPaint     = Color.rgb(29, 29, 29)
+hourTickMarkColor   = Color.rgb(240, 240, 240)
+minuteTickMarkColor = Color.rgb(240, 240, 240)
+hourNeedleColor     = Color.rgb(190, 190, 190)
+minuteNeedleColor   = Color.rgb(190, 190, 190)
+secondNeedleColor   = Color.rgb(0, 244, 0)
+setDateColor        = Color.rgb(190, 190, 190)
+setSecondsVisible   = true
+setTextVisible      = false
+setTitleVisible     = false
+```
+![PlainClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/PlainClockSkin.png)
+
+***
+
+# DBClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+discreteSeconds   = false
+discreteMinutes   = true
+secondNeedleColor = Color.rgb(167, 0, 0)
+secondsVisible    = true
+```
+![DBClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DBClockSkin.png)
