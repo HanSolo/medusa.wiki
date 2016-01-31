@@ -260,3 +260,13 @@ barColor   = Color.CYAN
 valueColor = Color.WHITE
 ```
 ![LevelSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LevelSkin.png)
+
+***
+
+#LinearSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+barColor   = Gauge.DARK_COLOR
+```
+![LinearSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LinearSkin.png)
