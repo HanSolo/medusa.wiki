@@ -13,6 +13,8 @@ Please find a list of the available skins incl. screenshots and default settings
 ## Demos
 You can find some demos that show how to make use of Medusa [here](https://github.com/HanSolo/medusademo).
 
+On my blog [harmonic-code.org](http://harmoniccode.blogspot.de/search/label/medusa) you could also find information related to the usage of Medusa.
+
 ## Gauge Overview
 On the following image you can see the main features of a standard Medusa Gauge.
 ![Gauge Overview](https://dl.dropboxusercontent.com/u/84552/medusa/GaugeDescription.png)
