@@ -101,3 +101,13 @@ secondNeedleColor = Color.rgb(167, 0, 0)
 secondsVisible    = true
 ```
 ![DBClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DBClockSkin.png)
+
+***
+
+# FatClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+discreteMinutes   = true
+```
+![FatClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/FatClockSkin.png)
