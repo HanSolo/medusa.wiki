@@ -10,13 +10,12 @@ Please find a list of the available skins incl. screenshots and default settings
 * [Gauge Skins](https://github.com/HanSolo/Medusa/wiki/Gauge Skins)
 * [Clock Skins](https://github.com/HanSolo/Medusa/wiki/Clock-Skins)
 
-## Gauge Overview
-On the following image you can see the main features of a standard Medusa Gauge.
-![Gauge Overview](https://dl.dropboxusercontent.com/u/84552/medusa/GaugeDescription.png)
-
 ## Demos
 You can find some demos that show how to make use of Medusa [here](https://github.com/HanSolo/medusademo).
 
+## Gauge Overview
+On the following image you can see the main features of a standard Medusa Gauge.
+![Gauge Overview](https://dl.dropboxusercontent.com/u/84552/medusa/GaugeDescription.png)
 
 To create a standard Medusa Gauge you can and should use the provided GaugeBuilder. The following example shows the GaugeBuilder with most of the available features for the standard Medusa Gauge.
 To play around with it you have to enable the different boolean properties.
