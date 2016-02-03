@@ -108,6 +108,17 @@ secondsVisible    = true
 
 Default presets when using ClockBuilder or setSkinType() method
 ```java
-discreteMinutes   = true
+discreteMinutes = true
 ```
 ![FatClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/FatClockSkin.png)
+
+***
+
+# RoundLcdClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+textVisible = true
+dateVisible = true
+```
+![RoundLcdClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/RoundLcdClockSkin.png)
