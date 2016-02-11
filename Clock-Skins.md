@@ -122,3 +122,18 @@ textVisible = true
 dateVisible = true
 ```
 ![RoundLcdClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/RoundLcdClockSkin.png)
+
+***
+
+# DigitalClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+secondsVisible = true
+dateVisible    = true
+hourColor      = Color.WHITE
+minuteColor    = Color.rgb(0,191,255)
+secondColor    = Color.WHITE
+dateColor      = Color.WHITE
+```
+![DigitalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DigitalClockSkin.png)
