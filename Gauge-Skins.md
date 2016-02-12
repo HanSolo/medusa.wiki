@@ -290,3 +290,18 @@ Default presets when using GaugeBuilder or setSkinType() method
 barColor   = Gauge.DARK_COLOR
 ```
 ![SimpleDigitalSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SimpleDigitalSkin.png)
+
+***
+
+#SectionSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+backgroundPaint    = Gauge.DARK_COLOR
+autoScale          = false
+valueVisible       = false
+knobColor          = Color.rgb(82,82,84)
+sectionsVisible    = true
+sectionTextVisible = true
+```
+![SectionSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SectionSkin.png)
