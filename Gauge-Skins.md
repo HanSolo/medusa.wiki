@@ -169,8 +169,10 @@ backgroundPaint    = Color.DARKGRAY
 decimals           = 0
 sectionTextVisible = true
 needleColor        = Color.web("#5a615f")
+needleBorderColor  = Color.WHITE
 valueColor         = Color.WHITE
 titleColor         = Color.WHITE
+tickLabelColor     = Color.WHITE
 ```
 **Attention:**
 Keep in mind that you have to add sections to see the colored areas
