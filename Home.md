@@ -21,6 +21,9 @@ On the following image you can see the main features of a standard Medusa Gauge.
 
 To create a standard Medusa Gauge you can and should use the provided GaugeBuilder. The following example shows the GaugeBuilder with most of the available features for the standard Medusa Gauge.
 To play around with it you have to enable the different boolean properties.
+
+If you scroll to the right you will find descriptions of each variable.
+
 ```java
 Gauge gauge = 
       GaugeBuilder.create()
