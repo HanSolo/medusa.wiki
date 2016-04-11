@@ -137,3 +137,18 @@ secondColor    = Color.WHITE
 dateColor      = Color.WHITE
 ```
 ![DigitalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DigitalClockSkin.png)
+
+***
+
+# MinimalClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+backgroundPaint = Color.rgb(255, 255, 255, 0.3)
+textColor       = Color.WHITE
+minuteColor     = Color.rgb(59, 209, 255)
+secondColor     = Color.rgb(255, 255, 255, 0.8)
+secondsVisible  = true
+dateVisible     = true
+```
+![DigitalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/MinimalClockSkin.png)
