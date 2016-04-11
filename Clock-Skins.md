@@ -151,4 +151,4 @@ secondColor     = Color.rgb(255, 255, 255, 0.8)
 secondsVisible  = true
 dateVisible     = true
 ```
-![DigitalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/MinimalClockSkin.png)
+![MinimalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/MinimalClockSkin.png)
