@@ -307,3 +307,29 @@ sectionsVisible    = true
 sectionTextVisible = true
 ```
 ![SectionSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SectionSkin.png)
+
+***
+
+#BarSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+animated           = true
+animationDuration  = 1000
+gradientBarEnabled = true
+```
+![BarSkin](https://dl.dropboxusercontent.com/u/84552/medusa/BarSkin.png)
+
+***
+
+#WhiteSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+animated           = true
+animationDuration  = 1000
+barColor           = Color.WHITE
+valueColor         = Color.WHITE
+unitColor          = Color.WHITE
+```
+![WhiteSkin](https://dl.dropboxusercontent.com/u/84552/medusa/WhiteSkin.png)
