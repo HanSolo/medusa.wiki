@@ -333,3 +333,15 @@ valueColor         = Color.WHITE
 unitColor          = Color.WHITE
 ```
 ![WhiteSkin](https://dl.dropboxusercontent.com/u/84552/medusa/WhiteSkin.png)
+
+***
+
+#ChargeSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+animated           = true
+minValue           = 0.0
+maxValue           = 1.0
+```
+![ChargeSkin](https://dl.dropboxusercontent.com/u/84552/medusa/ChargeSkin.png)
