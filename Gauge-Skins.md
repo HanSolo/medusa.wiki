@@ -345,3 +345,21 @@ minValue           = 0.0
 maxValue           = 1.0
 ```
 ![ChargeSkin](https://dl.dropboxusercontent.com/u/84552/medusa/ChargeSkin.png)
+
+***
+
+#SimpleSectionSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+animated           = true
+startAngle         = 150
+angleRange         = 300
+sectionsVisible    = true
+barBackgroundColor = Color.rgb(150, 150, 150, 0.25)
+barColor           = Color.rgb(69, 106, 207)
+titleColor         = Color.rgb(90, 90, 90)
+unitColor          = Color.rgb(90, 90, 90)
+valueColor         = Color.rgb(90, 90, 90)
+```
+![SimpleSectionSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SimpleSectionSkin.png)
