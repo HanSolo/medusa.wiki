@@ -125,7 +125,7 @@ dateVisible = true
 
 ***
 
-# DigitalClockSkin
+# SlimClockSkin
 
 Default presets when using ClockBuilder or setSkinType() method
 ```java
@@ -136,7 +136,7 @@ minuteColor    = Color.rgb(0,191,255)
 secondColor    = Color.WHITE
 dateColor      = Color.WHITE
 ```
-![DigitalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DigitalClockSkin.png)
+![SlimClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SlimClockSkin.png)
 
 ***
 
@@ -152,3 +152,15 @@ secondsVisible  = true
 dateVisible     = true
 ```
 ![MinimalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/MinimalClockSkin.png)
+
+***
+
+# DigitalClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+textVisible     = true
+secondsVisible  = true
+dateVisible     = true
+```
+![DigitalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DigitalClockSkin.png)
