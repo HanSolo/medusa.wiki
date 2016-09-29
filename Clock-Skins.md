@@ -164,3 +164,15 @@ secondsVisible  = true
 dateVisible     = true
 ```
 ![DigitalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DigitalClockSkin.png)
+
+***
+
+# TextClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+textVisible     = true
+secondsVisible  = true
+dateVisible     = true
+```
+![TextClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TextClockSkin.png)
