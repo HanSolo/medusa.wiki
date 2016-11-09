@@ -176,3 +176,23 @@ secondsVisible  = true
 dateVisible     = true
 ```
 ![TextClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TextClockSkin.png)
+
+***
+
+# DesignClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+textVisible     = true
+secondsVisible  = true
+dateVisible     = true
+discreteHours   = false
+discreteMinutes = false
+discreteSeconds = false
+textVisible     = false
+dateVisible     = false
+secondsVisible  = false
+hourColor       = Color.RED
+backgroundPaint = Color.WHITE
+```
+![DesignClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DesignClockSkin.png)
