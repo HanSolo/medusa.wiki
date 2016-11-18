@@ -196,3 +196,29 @@ hourColor       = Color.RED
 backgroundPaint = Color.WHITE
 ```
 ![DesignClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DesignClockSkin.png)
+
+***
+
+# IndustrialClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+backgroundPaint     = Color.web("#efefef")
+hourColor           = Color.web("#2a2a2a")
+minuteColor         = Color.web("#2a2a2a")
+secondColor         = Color.web("#d1222b")
+hourTickMarkColor   = Color.BLACK
+minuteTickMarkColor = Color.BLACK
+tickLabelsVisible   = false
+tickLabelColor      = Color.BLACK
+dateColor           = Color.BLACK
+dateVisible         = false
+SecondsVisible      = true
+textVisible         = false
+textColor           = Color.BLACK
+titleVisible        = false
+titleColor          = Color.BLACK
+borderPaint         = Color.BLACK
+borderWidth         = 5
+```
+![IndustrialClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/IndustrialClockSkin.png)
