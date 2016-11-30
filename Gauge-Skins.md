@@ -363,3 +363,37 @@ unitColor          = Color.rgb(90, 90, 90)
 valueColor         = Color.rgb(90, 90, 90)
 ```
 ![SimpleSectionSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SimpleSectionSkin.png)
+
+***
+
+#TileKpiSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+knobPosition        = Pos.BOTTOM_CENTER
+decimals            = 0
+backgroundPaint     = Color.rgb(42, 42, 42)
+foregroundBaseColor = Color.rgb(238, 238, 238)
+barColor            = Color.rgb(238, 238, 238)
+thresholdVisible    = true
+thresholdColor      = Color.rgb(41, 177, 255)
+needleColor         = Color.rgb(238, 238, 238)
+angleRange          = 180
+```
+![TileKpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileKpiSkin.png)
+
+***
+
+#TileTextKpiSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+decimals            = 0
+backgroundPaint     = Color.rgb(42, 42, 42)
+foregroundBaseColor = Color.rgb(238, 238, 238)
+barColor            = Color.rgb(41, 177, 255)
+valueColor          = Color.rgb(238, 238, 238)
+thresholdVisible    = true
+thresholdColor      = Color.rgb(139, 144, 146)
+```
+![TileTextKpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileTextKpiSkin.png)
