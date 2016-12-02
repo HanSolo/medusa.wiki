@@ -375,6 +375,7 @@ decimals            = 0
 backgroundPaint     = Color.rgb(42, 42, 42)
 foregroundBaseColor = Color.rgb(238, 238, 238)
 barColor            = Color.rgb(238, 238, 238)
+valueColor          = Color.rgb(238, 238, 238)
 thresholdVisible    = true
 thresholdColor      = Color.rgb(41, 177, 255)
 needleColor         = Color.rgb(238, 238, 238)
@@ -393,6 +394,7 @@ backgroundPaint     = Color.rgb(42, 42, 42)
 foregroundBaseColor = Color.rgb(238, 238, 238)
 barColor            = Color.rgb(41, 177, 255)
 valueColor          = Color.rgb(238, 238, 238)
+unitColor           = Color.rgb(238, 238, 238)
 thresholdVisible    = true
 thresholdColor      = Color.rgb(139, 144, 146)
 ```
