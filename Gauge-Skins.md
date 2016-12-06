@@ -399,3 +399,22 @@ thresholdVisible    = true
 thresholdColor      = Color.rgb(139, 144, 146)
 ```
 ![TileTextKpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileTextKpiSkin.png)
+
+***
+
+#TileSparklineSkin
+
+Default presets when using GaugeBuilder or setSkinType() method
+```java
+decimals            = 0
+backgroundPaint     = Color.rgb(42, 42, 42)
+foregroundBaseColor = Color.rgb(238, 238, 238)
+barColor            = Color.rgb(41,177,255)
+valueColor          = Color.rgb(238, 238, 238)
+unitColor           = Color.rgb(238, 238, 238)
+averagingEnabled    = true
+averagingPeriod     = 10
+averageColor        = Color.rgb(238, 238, 238, 0.5)
+animated            = false
+```
+![TileSparklineSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileSparklineSkin.png)
