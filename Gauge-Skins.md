@@ -376,7 +376,7 @@ backgroundPaint     = Color.rgb(42, 42, 42)
 foregroundBaseColor = Color.rgb(238, 238, 238)
 barColor            = Color.rgb(238, 238, 238)
 valueColor          = Color.rgb(238, 238, 238)
-thresholdVisible    = true
+thresholdVisible    = false
 thresholdColor      = Color.rgb(41, 177, 255)
 needleColor         = Color.rgb(238, 238, 238)
 angleRange          = 180
@@ -395,7 +395,7 @@ foregroundBaseColor = Color.rgb(238, 238, 238)
 barColor            = Color.rgb(41, 177, 255)
 valueColor          = Color.rgb(238, 238, 238)
 unitColor           = Color.rgb(238, 238, 238)
-thresholdVisible    = true
+thresholdVisible    = false
 thresholdColor      = Color.rgb(139, 144, 146)
 ```
 ![TileTextKpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileTextKpiSkin.png)
