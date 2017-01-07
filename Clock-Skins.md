@@ -222,3 +222,26 @@ borderPaint         = Color.BLACK
 borderWidth         = 5
 ```
 ![IndustrialClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/IndustrialClockSkin.png)
+
+***
+
+# TileClockSkin
+
+Default presets when using ClockBuilder or setSkinType() method
+```java
+backgroundPaint = Color.rgb(42,42,42)
+hourColor       = Color.rgb(238, 238, 238)
+minuteColor     = Color.rgb(238, 238, 238)
+secondColor     = Color.rgb(238, 238, 238)
+knobColor       = Color.rgb(238, 238, 238)
+hourTickMarkColor = Color.rgb(238, 238, 238)
+minuteTickMarkColor = Color.rgb(238, 238, 238)
+titleColor          = Color.rgb(238, 238, 238)
+dateColor           = Color.rgb(238, 238, 238)
+textColor           = Color.rgb(238, 238, 238)
+secondsVisible      = false
+titleVisible        = true
+dateVisible         = false
+textVisible         = false
+```
+![TileClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileClockSkin.png)
