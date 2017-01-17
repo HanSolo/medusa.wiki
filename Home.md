@@ -15,6 +15,8 @@ You can find some demos that show how to make use of Medusa [here](https://githu
 
 On my blog [harmonic-code.org](http://harmoniccode.blogspot.de/search/label/medusa) you could also find information related to the usage of Medusa.
 
+There also is a little video on youtube of version 5.5 [youtube] (https://youtu.be/l2ZYO4HXjLg)
+
 ## Gauge Overview
 On the following image you can see the main features of a standard Medusa Gauge.
 ![Gauge Overview](https://dl.dropboxusercontent.com/u/84552/medusa/GaugeDescription.png)
