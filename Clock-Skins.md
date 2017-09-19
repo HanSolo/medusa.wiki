@@ -14,7 +14,7 @@ textVisible         = false
 dateVisible         = false
 
 ```
-![ClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/ClockSkin.png)
+![ClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/ClockSkin.png?raw=true)
 
 ***
 
@@ -33,7 +33,7 @@ titleVisible        = false
 textVisible         = false
 dateVisible         = false
 ```
-![ClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/Yota2ClockSkin.png)
+![ClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/Yota2ClockSkin.png?raw=true)
 
 ***
 
@@ -48,7 +48,7 @@ alarmsEnabled  = false
 titleVisible   = false
 dateVisible    = false
 ```
-![LcdClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LcdClockSkin.png)
+![LcdClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/LcdClockSkin.png?raw=true)
 
 ***
 
@@ -68,7 +68,7 @@ setSecondsVisible   = true
 setTextVisible      = false
 setTitleVisible     = false
 ```
-![PearClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/PearClockSkin.png)
+![PearClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/PearClockSkin.png?raw=true)
 
 ***
 
@@ -87,7 +87,7 @@ setSecondsVisible   = true
 setTextVisible      = false
 setTitleVisible     = false
 ```
-![PlainClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/PlainClockSkin.png)
+![PlainClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/PlainClockSkin.png?raw=true)
 
 ***
 
@@ -100,7 +100,7 @@ discreteMinutes   = true
 secondNeedleColor = Color.rgb(167, 0, 0)
 secondsVisible    = true
 ```
-![DBClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DBClockSkin.png)
+![DBClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/DBClockSkin.png?raw=true)
 
 ***
 
@@ -110,7 +110,7 @@ Default presets when using ClockBuilder or setSkinType() method
 ```java
 discreteMinutes = true
 ```
-![FatClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/FatClockSkin.png)
+![FatClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/FatClockSkin.png?raw=true)
 
 ***
 
@@ -121,7 +121,7 @@ Default presets when using ClockBuilder or setSkinType() method
 textVisible = true
 dateVisible = true
 ```
-![RoundLcdClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/RoundLcdClockSkin.png)
+![RoundLcdClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/RoundLcdClockSkin.png?raw=true)
 
 ***
 
@@ -136,7 +136,7 @@ minuteColor    = Color.rgb(0,191,255)
 secondColor    = Color.WHITE
 dateColor      = Color.WHITE
 ```
-![SlimClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SlimClockSkin.png)
+![SlimClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/SlimClockSkin.png?raw=true)
 
 ***
 
@@ -151,7 +151,7 @@ secondColor     = Color.rgb(255, 255, 255, 0.8)
 secondsVisible  = true
 dateVisible     = true
 ```
-![MinimalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/MinimalClockSkin.png)
+![MinimalClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/MinimalClockSkin.png?raw=true)
 
 ***
 
@@ -163,7 +163,7 @@ textVisible     = true
 secondsVisible  = true
 dateVisible     = true
 ```
-![DigitalClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DigitalClockSkin.png)
+![DigitalClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/DigitalClockSkin.png?raw=true)
 
 ***
 
@@ -175,7 +175,7 @@ textVisible     = true
 secondsVisible  = true
 dateVisible     = true
 ```
-![TextClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TextClockSkin.png)
+![TextClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/TextClockSkin.png?raw=true)
 
 ***
 
@@ -195,7 +195,7 @@ secondsVisible  = false
 hourColor       = Color.RED
 backgroundPaint = Color.WHITE
 ```
-![DesignClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DesignClockSkin.png)
+![DesignClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/DesignClockSkin.png?raw=true)
 
 ***
 
@@ -221,7 +221,7 @@ titleColor          = Color.BLACK
 borderPaint         = Color.BLACK
 borderWidth         = 5
 ```
-![IndustrialClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/IndustrialClockSkin.png)
+![IndustrialClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/IndustrialClockSkin.png?raw=true)
 
 ***
 
@@ -244,4 +244,4 @@ titleVisible        = true
 dateVisible         = false
 textVisible         = false
 ```
-![TileClockSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileClockSkin.png)
+![TileClockSkin](https://github.com/HanSolo/Medusa/blob/master/images/TileClockSkin.png?raw=true)
