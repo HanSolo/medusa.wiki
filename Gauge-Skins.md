@@ -9,7 +9,7 @@ foregroundPaint = Color.BLACK
 lcdVisible      = true
 shadowsEnabled  = true
 ```
-![AmpSkin](https://dl.dropboxusercontent.com/u/84552/medusa/AmpSkin.png)
+![AmpSkin](https://github.com/HanSolo/Medusa/blob/master/images/AmpSkin.png?raw=true)
 
 ***
 
@@ -23,7 +23,7 @@ thresholdColor = Color.BLACK
 **Attention:**
 Keep in mind that you have to add sections to see the colored areas
 
-![BulletChartSkin](https://dl.dropboxusercontent.com/u/84552/medusa/BulletChartSkin.png)
+![BulletChartSkin](https://github.com/HanSolo/Medusa/blob/master/images/BulletChartSkin.png?raw=true)
 
 ***
 
@@ -35,7 +35,7 @@ decimals           = 0
 barBackgroundColor = Color.LIGHTGRAY
 barColor           = Color.rgb(93,190,205)
 ```
-![DashboardSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DashboardSkin.png)
+![DashboardSkin](https://github.com/HanSolo/Medusa/blob/master/images/DashboardSkin.png?raw=true)
 
 ***
 
@@ -51,7 +51,7 @@ unitColor       = Gauge.DARK_COLOR
 borderPaint     = Color.rgb(208, 208, 208)
 decimals        = 0
 ```
-![FlatSkin](https://dl.dropboxusercontent.com/u/84552/medusa/FlatSkin.png)
+![FlatSkin](https://github.com/HanSolo/Medusa/blob/master/images/FlatSkin.png?raw=true)
 
 ***
 
@@ -70,7 +70,7 @@ barBackgroundColor   = Color.rgb(232,231,223)
 barColor             = Color.rgb(255,0,39)
 angleRange           = 180
 ```
-![IndicatorSkin](https://dl.dropboxusercontent.com/u/84552/medusa/IndicatorSkin.png)
+![IndicatorSkin](https://github.com/HanSolo/Medusa/blob/master/images/IndicatorSkin.png?raw=true)
 
 ***
 
@@ -86,7 +86,7 @@ thresholdColor      = Color.rgb(45,86,184)
 needleColor         = Color.rgb(74,74,74)
 angleRange          = 128
 ```
-![KpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/KpiSkin.png)
+![KpiSkin](https://github.com/HanSolo/Medusa/blob/master/images/KpiSkin.png?raw=true)
 
 ***
 
@@ -106,7 +106,7 @@ tickLabelColor       = Color.rgb(151, 151, 151)
 tickMarkColor        = Color.BLACK
 tickLabelOrientation = TickLabelOrientation.ORTHOGONAL
 ```
-![ModernSkin](https://dl.dropboxusercontent.com/u/84552/medusa/ModernSkin.png)
+![ModernSkin](https://github.com/HanSolo/Medusa/blob/master/images/ModernSkin.png?raw=true)
 
 ***
 
@@ -125,7 +125,7 @@ Allowed values for knobPosition are
 * Pos.TOP_LEFT
 * Pos.BOTTOM_LEFT
 
-![QuarterSkin](https://dl.dropboxusercontent.com/u/84552/medusa/QuarterSkin.png)
+![QuarterSkin](https://github.com/HanSolo/Medusa/blob/master/images/QuarterSkin.png?raw=true)
 
 ***
 
@@ -141,7 +141,7 @@ Allowed values for knobPosition are
 * Pos.BOTTOM_CENTER (default)
 * Pos.TOP_CENTER
 
-![HSkin](https://dl.dropboxusercontent.com/u/84552/medusa/HSkin.png)
+![HSkin](https://github.com/HanSolo/Medusa/blob/master/images/HSkin.png?raw=true)
 
 ***
 
@@ -157,7 +157,7 @@ Allowed values for knobPosition are
 * Pos.CENTER_RIGHT (default)
 * Pos.CENTER_LEFT
 
-![VSkin](https://dl.dropboxusercontent.com/u/84552/medusa/VSkin.png)
+![VSkin](https://github.com/HanSolo/Medusa/blob/master/images/VSkin.png?raw=true)
 ***
 
 #SimpleSkin
@@ -176,7 +176,7 @@ tickLabelColor     = Color.WHITE
 ```
 **Attention:**
 Keep in mind that you have to add sections to see the colored areas
-![SimpleSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SimpleSkin.png)
+![SimpleSkin](https://github.com/HanSolo/Medusa/blob/master/images/SimpleSkin.png?raw=true)
 
 ***
 
@@ -191,7 +191,7 @@ titleColor         = Color.rgb(142,147,151)
 valueColor         = Color.rgb(228,231,238)
 unitColor          = Color.rgb(142,147,151)
 ```
-![SlimSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SlimSkin.png)
+![SlimSkin](https://github.com/HanSolo/Medusa/blob/master/images/SlimSkin.png?raw=true)
 
 ***
 
@@ -208,7 +208,7 @@ titleColor         = Color.WHITE
 valueColor         = Color.WHITE
 unitColor          = Color.WHITE
 ```
-![SpaceXSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SpaceXSkin.png)
+![SpaceXSkin](https://github.com/HanSolo/Medusa/blob/master/images/SpaceXSkin.png?raw=true)
 
 ***
 
@@ -221,7 +221,7 @@ tickLabelDecimals       = 1
 minMeasuredValueVisible = true
 maxMeasuredValueVisible = true
 ```
-![LcdSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LcdSkin.png)
+![LcdSkin](https://github.com/HanSolo/Medusa/blob/master/images/LcdSkin.png?raw=true)
 
 ***
 
@@ -237,7 +237,7 @@ sectionsVisible       = true
 majorTickMarksVisible = true
 majorTickMarkColor    = Color.WHITE
 ```
-![TinySkin](https://dl.dropboxusercontent.com/u/84552/medusa/TinySkin.png)
+![TinySkin](https://github.com/HanSolo/Medusa/blob/master/images/TinySkin.png?raw=true)
 
 ***
 
@@ -250,7 +250,7 @@ barColor           = Color.BLACK
 valueColor         = Color.WHITE
 orientation        = Orientation.HORIZONTAL
 ```
-![BatterySkin](https://dl.dropboxusercontent.com/u/84552/medusa/BatterySkin.png)
+![BatterySkin](https://github.com/HanSolo/Medusa/blob/master/images/BatterySkin.png?raw=true)
 
 ***
 
@@ -261,7 +261,7 @@ Default presets when using GaugeBuilder or setSkinType() method
 barColor   = Color.CYAN
 valueColor = Color.WHITE
 ```
-![LevelSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LevelSkin.png)
+![LevelSkin](https://github.com/HanSolo/Medusa/blob/master/images/LevelSkin.png?raw=true)
 
 ***
 
@@ -271,7 +271,7 @@ Default presets when using GaugeBuilder or setSkinType() method
 ```java
 barColor   = Gauge.DARK_COLOR
 ```
-![LinearSkin](https://dl.dropboxusercontent.com/u/84552/medusa/LinearSkin.png)
+![LinearSkin](https://github.com/HanSolo/Medusa/blob/master/images/LinearSkin.png?raw=true)
 
 ***
 
@@ -281,7 +281,7 @@ Default presets when using GaugeBuilder or setSkinType() method
 ```java
 barColor   = Gauge.DARK_COLOR
 ```
-![DigitalSkin](https://dl.dropboxusercontent.com/u/84552/medusa/DigitalSkin.png)
+![DigitalSkin](https://github.com/HanSolo/Medusa/blob/master/images/DigitalSkin.png?raw=true)
 
 ***
 
@@ -291,7 +291,7 @@ Default presets when using GaugeBuilder or setSkinType() method
 ```java
 barColor   = Gauge.DARK_COLOR
 ```
-![SimpleDigitalSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SimpleDigitalSkin.png)
+![SimpleDigitalSkin](https://github.com/HanSolo/Medusa/blob/master/images/SimpleDigitalSkin.png?raw=true)
 
 ***
 
@@ -306,7 +306,7 @@ knobColor          = Color.rgb(82,82,84)
 sectionsVisible    = true
 sectionTextVisible = true
 ```
-![SectionSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SectionSkin.png)
+![SectionSkin](https://github.com/HanSolo/Medusa/blob/master/images/SectionSkin.png?raw=true)
 
 ***
 
@@ -318,7 +318,7 @@ animated           = true
 animationDuration  = 1000
 gradientBarEnabled = true
 ```
-![BarSkin](https://dl.dropboxusercontent.com/u/84552/medusa/BarSkin.png)
+![BarSkin](https://github.com/HanSolo/Medusa/blob/master/images/BarSkin.png?raw=true)
 
 ***
 
@@ -332,7 +332,7 @@ barColor           = Color.WHITE
 valueColor         = Color.WHITE
 unitColor          = Color.WHITE
 ```
-![WhiteSkin](https://dl.dropboxusercontent.com/u/84552/medusa/WhiteSkin.png)
+![WhiteSkin](https://github.com/HanSolo/Medusa/blob/master/images/WhiteSkin.png?raw=true)
 
 ***
 
@@ -344,7 +344,7 @@ animated           = true
 minValue           = 0.0
 maxValue           = 1.0
 ```
-![ChargeSkin](https://dl.dropboxusercontent.com/u/84552/medusa/ChargeSkin.png)
+![ChargeSkin](https://github.com/HanSolo/Medusa/blob/master/images/ChargeSkin.png?raw=true)
 
 ***
 
@@ -362,7 +362,7 @@ titleColor         = Color.rgb(90, 90, 90)
 unitColor          = Color.rgb(90, 90, 90)
 valueColor         = Color.rgb(90, 90, 90)
 ```
-![SimpleSectionSkin](https://dl.dropboxusercontent.com/u/84552/medusa/SimpleSectionSkin.png)
+![SimpleSectionSkin](https://github.com/HanSolo/Medusa/blob/master/images/SimpleSectionSkin.png?raw=true)
 
 ***
 
@@ -381,7 +381,7 @@ thresholdColor      = Color.rgb(41, 177, 255)
 needleColor         = Color.rgb(238, 238, 238)
 angleRange          = 180
 ```
-![TileKpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileKpiSkin.png)
+![TileKpiSkin](https://github.com/HanSolo/Medusa/blob/master/images/TileKpiSkin.png?raw=true)
 
 ***
 
@@ -398,7 +398,7 @@ unitColor           = Color.rgb(238, 238, 238)
 thresholdVisible    = false
 thresholdColor      = Color.rgb(139, 144, 146)
 ```
-![TileTextKpiSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileTextKpiSkin.png)
+![TileTextKpiSkin](https://github.com/HanSolo/Medusa/blob/master/images/TileTextKpiSkin.png?raw=true)
 
 ***
 
@@ -417,4 +417,4 @@ averagingPeriod     = 10
 averageColor        = Color.rgb(238, 238, 238, 0.5)
 animated            = false
 ```
-![TileSparklineSkin](https://dl.dropboxusercontent.com/u/84552/medusa/TileSparklineSkin.png)
+![TileSparklineSkin](https://github.com/HanSolo/Medusa/blob/master/images/TileSparklineSkin.png?raw=true)
